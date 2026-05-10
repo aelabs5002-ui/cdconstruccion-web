@@ -1,0 +1,20 @@
+# Backups
+*backup*
+*.bak
+*.tmp
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+logs
+*.log
+
+# Entorno Local
+.env
+.env.local
+.vscode/
+.idea/
+.DS_Store
